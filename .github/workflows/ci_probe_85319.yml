@@ -23,3 +23,5 @@ jobs:
           v=json.load(open('/tmp/v.json'))
           print("VARS",json.dumps(v))
           PY2
+
+# retrigger 1797971687.0830464
